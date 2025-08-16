@@ -245,6 +245,3 @@ To run the tests, you need to execute the commands inside the `app` Docker conta
 -   **Conflict Errors:** Attempting to add a drug that already exists in a user's list will return a `409 Conflict` status.
 -   **Internal Server Errors:** Unexpected errors will return a `500 Internal Server Error` status.
 
-## Contributing
-
-Feel free to fork the repository and submit pull requests.
